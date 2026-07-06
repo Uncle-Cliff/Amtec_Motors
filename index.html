@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amtec Motors | Site in Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- DEVELOPMENT BANNER -->
+<div class="dev-banner" id="devBanner">
+  <div class="dev-banner-inner">
+    <span class="dev-banner-icon">🚧</span>
+    <span><strong>Site in development.</strong> We're building the rest of amtecmotors.co.zw — thanks for your patience.</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="logo-link">
+      <img src="logo.jpg" alt="Amtec Motors logo" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#" class="nav-link" data-soon="About Us">Service</a>
+      <a href="#vehicles" class="nav-link">Vehicles</a>
+      <a href="" class="nav-link">Parts</a>
+       <a href="#why-amtec" class="nav-link">Why Amtec</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn btn-primary" id="quoteBtn" onclick="window.location.href='mailto:sales@amtec.co.zw'">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+  Get Quote
+</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image:url('https://editorial-bkend.davinci-cms.com/storage/files/folders/Vehicles/new-magnite/acenta.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('https://www-europe.nissan-cdn.net/content/dam/Nissan/za/vehicles/navara/grades/Double/2.5-DDTi-PRO-2X-4X2-AT.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('https://www.croconissan.co.zw/media/tsvgyfju/01_patrol-y62-2022_design_the-bold-new-nissan-patrol.jpg?width=950&height=520&v=1d8dd5973f518e0')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="Previous slide">&#10094;</button>
+    <button class="hero-arrow hero-arrow-right" id="heroNext" aria-label="Next slide">&#10095;</button>
+
+    <div class="hero-content">
+      <span class="hero-badge">Site in development</span>
+      <h1>Driving You<br><span class="text-blue">into the future.</span></h1>
+      <p>Zimbabwe's home for Nissan &amp; Mazda vehicles, parts and servicing since 1953.<br>
+      We're putting the finishing touches on our new site — the full experience is on its way.</p>
+      <div class="hero-cta-row">
+        <a href="#vehicles" class="btn btn-primary btn-lg">Explore Our Range <span aria-hidden="true">&rarr;</span></a>
+        <a href="#notify" class="btn btn-ghost btn-lg">Notify Me at Launch</a>
+      </div>
+    </div>
+
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- VEHICLES -->
+  <section class="vehicles" id="vehicles">
+    <div class="container">
+      <p class="eyebrow">OUR LINEUP</p>
+      <h2 class="section-title">LEADING BRANDS. PROVEN PERFORMANCE.</h2>
+      <div class="title-underline"></div>
+
+      <div class="brand-filters" id="brandFilters">
+        <button class="filter-btn active" data-filter="all">All Vehicles</button>
+        <button class="filter-btn" data-filter="nissan"><span class="filter-dot nissan-dot"></span>NISSAN</button>
+        <button class="filter-btn" data-filter="mazda"><span class="filter-dot mazda-dot"></span>MAZDA</button>
+      </div>
+
+      <div class="vehicle-grid" id="vehicleGrid">
+
+        <article class="vehicle-card" data-brand="nissan">
+          <div class="vehicle-img-wrap">
+            <img src="https://editorial-bkend.davinci-cms.com/storage/files/folders/Vehicles/new-magnite/acenta.jpg" alt="Nissan Magnite" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">NISSAN</span>
+            <h3>MAGNITE</h3>
+            <p>Compact SUV</p>
+          </div>
+        </article>
+
+        <article class="vehicle-card" data-brand="nissan">
+          <div class="vehicle-img-wrap">
+            <img src="https://www-europe.nissan-cdn.net/content/dam/Nissan/za/vehicles/navara/grades/Navara-SC.jpg.ximg.l_4_h.smart.jpg" alt="Nissan Navara Single Cab" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">NISSAN</span>
+            <h3>NAVARA</h3>
+            <p>Single Cab</p>
+          </div>
+        </article>
+
+        <article class="vehicle-card" data-brand="nissan">
+          <div class="vehicle-img-wrap">
+            <img src="https://www-europe.nissan-cdn.net/content/dam/Nissan/za/vehicles/navara/grades/Double/2.5-DDTi-PRO-2X-4X2-AT.jpg" alt="Nissan Navara Double Cab" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">NISSAN</span>
+            <h3>NAVARA</h3>
+            <p>Double Cab</p>
+          </div>
+        </article>
+
+        <article class="vehicle-card" data-brand="nissan">
+          <div class="vehicle-img-wrap">
+            <img src="https://www.croconissan.co.zw/media/uilhvd3n/nissan-terra-colour-06-dark-red-521817.jpg" alt="Nissan Terra" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">NISSAN</span>
+            <h3>TERRA</h3>
+            <p>7-Seater SUV</p>
+          </div>
+        </article>
+
+        <article class="vehicle-card" data-brand="nissan">
+          <div class="vehicle-img-wrap">
+            <img src="https://www.croconissan.co.zw/media/tsvgyfju/01_patrol-y62-2022_design_the-bold-new-nissan-patrol.jpg?width=950&height=520&v=1d8dd5973f518e0" alt="Nissan Patrol" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">NISSAN</span>
+            <h3>PATROL</h3>
+            <p>Premium SUV</p>
+          </div>
+        </article>
+
+        <article class="vehicle-card" data-brand="mazda">
+          <div class="vehicle-img-wrap">
+            <img src="https://www.mazda.co.th/_next/image?url=https%3A%2F%2Fmazda-media-s3.s3.ap-southeast-1.amazonaws.com%2Fs3fs-public%2F2024-12%2FDBL-2.2-XT-HI-RACER-8AT.webp%3FVersionId%3D6dYC9UmElFzf1Syh9Qy_H5MW7bj9OaH7&w=828&q=100" alt="Mazda BT-50" loading="lazy">
+          </div>
+          <div class="vehicle-info">
+            <span class="vehicle-brand">MAZDA</span>
+            <h3>BT-50</h3>
+            <p>Pickup Truck</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="vehicle-note">Full vehicle detail pages, pricing and specifications are on the way as part of our new website.</p>
+    </div>
+  </section>
+
+  <!-- WHY AMTEC + JOURNEY -->
+  <section class="why-journey" id="why-amtec">
+    <div class="container two-col">
+
+      <div class="why-col">
+        <h2 class="section-title small-title">WHY CHOOSE AMTEC MOTORS?</h2>
+        <div class="title-underline left"></div>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
+            </div>
+            <div>
+              <h4>Trusted Quality</h4>
+              <p>We partner with Nissan and Mazda to deliver vehicles built to the highest standards.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M16 3.5c1.7.4 3 2 3 3.9 0 1.9-1.3 3.5-3 3.9"/><path d="M22 21c0-3-1.7-5-4-5.8"/></svg>
+            </div>
+            <div>
+              <h4>Customer First</h4>
+              <p>Your satisfaction drives everything we do. Before, during, and after the sale.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 1 1-5.4 5.4L2 19l3 3 7.3-7.3a4 4 0 1 1 5.4-5.4z"/></svg>
+            </div>
+            <div>
+              <h4>Genuine Parts &amp; Servicing</h4>
+              <p>Nationwide support with genuine Nissan and Mazda parts, plus expert servicing for your vehicle.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 2.5l4 4-9 9L2 17l1.5-4.5 9-9z"/><path d="M17.5 6.5L21 3"/><circle cx="19.5" cy="4.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <h4>Built on Integrity</h4>
+              <p>Honest practices and transparent relationships you can rely on.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="journey-col">
+        <h2 class="section-title small-title">OUR JOURNEY</h2>
+        <div class="title-underline left"></div>
+
+        <div class="journey-steps">
+          <div class="journey-step done">
+            <div class="journey-circle">&#10003;</div>
+            <span>Design</span>
+          </div>
+          <div class="journey-line done"></div>
+          <div class="journey-step done">
+            <div class="journey-circle">&#10003;</div>
+            <span>Build</span>
+          </div>
+          <div class="journey-line active"></div>
+          <div class="journey-step active">
+            <div class="journey-circle spin-icon">&#9881;</div>
+            <span>Website Launch</span>
+          </div>
+          <div class="journey-line"></div>
+          <div class="journey-step">
+            <div class="journey-circle">&#128640;</div>
+            <span>Launch</span>
+          </div>
+        </div>
+
+        <div class="progress-bar-wrap">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill" style="width:0%"></div>
+          </div>
+          <span class="progress-pct" id="progressPct">50%</span>
+        </div>
+
+        <h4 class="journey-status">Building in progress</h4>
+        <p>We're developing the rest of amtecmotors.co.zw — full vehicle pages, parts catalogue and service booking — to bring you the complete Amtec Motors experience.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="notify">
+    <div class="container newsletter-inner">
+      <div class="newsletter-text">
+        <div class="newsletter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+        </div>
+        <div>
+          <h3>BE THE FIRST TO KNOW</h3>
+          <p>Sign up and we'll notify you the moment the full site — and our latest offers — go live.</p>
+        </div>
+      </div>
+
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-dark">Subscribe</button>
+      </form>
+    </div>
+    <p class="newsletter-fineprint">We respect your privacy. No spam, ever.</p>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <img src="logo.jpg" alt="Amtec Motors logo" class="footer-logo">
+      <p>Delivering genuine Nissan and Mazda vehicles, parts and servicing you can trust.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3C16.6 2.2 15.4 2 14 2c-3 0-5 1.8-5 5.2V9.5H6V13h3v9h4z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V21h3.38V8.5zM5.25 3a1.97 1.97 0 100 3.94 1.97 1.97 0 000-3.94zM21 13.4c0-3.6-1.9-5.3-4.5-5.3-2.07 0-3 1.14-3.5 1.94V8.5h-3.4c.04.9 0 12.5 0 12.5h3.4v-7c0-.37.03-.75.14-1.02.3-.75 1-1.53 2.16-1.53 1.53 0 2.16 1.16 2.16 2.87V21H21v-7.6z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>QUICK LINKS</h5>
+      <a href="#" data-soon="About Us">About Us</a>
+      <a href="#vehicles">Vehicles</a>
+      <a href="#why-amtec">Why Amtec</a>
+      <a href="#" data-soon="Careers">Careers</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>VEHICLES &amp; SERVICES</h5>
+      <a href="#vehicles">Nissan</a>
+      <a href="#vehicles">Mazda</a>
+      <a href="#" data-soon="Genuine Parts">Genuine Parts</a>
+      <a href="#" data-soon="Vehicle Servicing">Vehicle Servicing</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>CONTACT US</h5>
+      <p class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> 139-143 Robert Mugabe Road,Harare</p>
+      <p class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.4 2.1L8 9.7a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg> 0242 700 900/ 0242 707 794</p>
+      <p class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>sales@amtec.co.zw</p>
+      <p class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg> www.amtecmotors.co.zw</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Amtec Motors. A division of Amtec (Pvt) Ltd. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
